@@ -1,0 +1,6 @@
+@webpayments_HostAddress = http://localhost:5090
+
+GET {{webpayments_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
